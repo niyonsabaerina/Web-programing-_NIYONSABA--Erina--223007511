@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ERINA Hotel | Kigali</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="logo">
+            <h2>ERINA Hotel</h2>
+        </div>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="room.php">Rooms</a>
+            <a href="menu.php">Menu</a>
+            <a href="gallery.php">Gallery</a>
+            <a href="contact.php">Contact</a>
+        </div>
+
+        <div class="auth">
+            <a href="login.php">Login</a>
+            <a href="register.php">Sign Up</a>
+        </div>
+
+    </div>
+
+    <!-- HERO SLIDER -->
+    <div class="slider">
+        <img id="slide" src="images/room1.jpg">
+    </div>
+
+    <!-- CONTENT -->
+    <div class="container">
+
+        <div class="form-box">
+
+            <h2>Welcome to ERINA Hotel</h2>
+
+            <p>
+                NE Hotel offers rooms, food, drinks, fruits, and seminar halls in Kigali.
+                Please create an account to book any service.
+            </p>
+
+            <!-- SERVICES PREVIEW -->
+            <div class="services">
+
+                <div class="card">
+                    <h3>🏨 Rooms</h3>
+                    <p>Single, Double, VIP rooms</p>
+                    <a href="login.php" class="btn-lock">Login to Book</a>
+                </div>
+
+                <div class="card">
+                    <h3>🍽️ Food</h3>
+                    <p>Fish, Chicken, Local dishes</p>
+                    <a href="login.php" class="btn-lock">Login to Order</a>
+                </div>
+
+                <div class="card">
+                    <h3>🏢 Seminar Hall</h3>
+                    <p>Meetings & Events</p>
+                    <a href="login.php" class="btn-lock">Login to Reserve</a>
+                </div>
+
+            </div>
+
+            <div class="notice">
+                <h3>Notice</h3>
+                <p>
+                    You must register and login before booking or ordering any service.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SLIDER SCRIPT -->
+    <script>
+        let images = ["images/room1.jpg", "images/food1.jpg", "images/hall1.jpg"];
+        let i = 0;
+
+        function slideShow() {
+            document.getElementById("slide").src = images[i];
+            i = (i + 1) % images.length;
+            setTimeout(slideShow, 4000);
+        }
+
+        window.onload = slideShow;
+    </script>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="footer-container">
+            <div>
+                <h3>NE Hotel</h3>
+                <p>Your comfort, our priority.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.php">About Us</a>
+                <a href="menu.php">Menu</a>
+                <a href="order.php">Order</a>
+                <a href="gallery.php">Gallery</a>
+                <a href="contact.php">Contact Us</a>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <p>Email: info@nehotel.com</p>
+                <p>Phone: +250 780 581 260</p>
+                <div style="margin-top:15px;">
+                    <p style="margin:5px 0; font-size:14px;"><strong>Follow Us:</strong></p>
+                    <a href="https://x.com/ntongesten" target="_blank" style="color:#ddd; text-decoration:none; display:inline-block; margin:5px 5px 5px 0;">𝕏 Twitter</a>
+                    <a href="https://www.facebook.com/erickseniz" target="_blank" style="color:#ddd; text-decoration:none; display:inline-block; margin:5px 5px;">📘 Facebook</a>
+                    <a href="https://wa.me/250780581260" target="_blank" style="color:#ddd; text-decoration:none; display:inline-block; margin:5px 0;">📱 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 ERINA Hotel. All Rights Reserved.
+        </div>
+    </div>
+
+    <script src="js/active-nav.js"></script>
+
+</body>
+
+</html>
